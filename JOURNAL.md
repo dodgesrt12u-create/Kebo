@@ -58,7 +58,7 @@ centred point rectangles and chamfered the edge and extruded and coloured the bo
 
 
 
-**Total time spent: h**
+**Total time spent: 4h**
 
 
 
