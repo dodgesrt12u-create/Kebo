@@ -15,8 +15,8 @@ total time: ""
 
 ## Janaury 1, 2027: <CREATING THE 3D ENCLOSURE!>
 
-<Today i am going to design>
+<Today i am going to design the enclosure for my kebo bot. I am going to use the onshape Android app to design the enclosure.Designing in phone is a nightmare. first I created a document named kebo on onshape and open the document. I started the sketch1 on front plane. I drawn here centred rectangle from the origin 47×47mm and extruded the box about 20 mm>
 
-<at least 1 picture of where you're currently at! the more the better>
+<assets/1.png>
 
 **Total time spent: 2h**
