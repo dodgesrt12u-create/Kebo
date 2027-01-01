@@ -35,10 +35,30 @@ and the inner diameter is 35.5mm. the gap between outer circle and inner circle 
 
 I making the cut out for the USB port and switch first open the sketch on the bottom and drawn the USB port and fillet at the four corners next on the right side wall I drawn the centred rectangle for the switch and extruded both
 
+![image on onshape](assets/7.jpg)
+![image on onshape](assets/8.jpg)
+![image on onshape](assets/9.jpg)
+![image on onshape](assets/10.jpg)
+![image on onshape](assets/11.jpg)
+
+#creating the back cover for the box and completing the enclosure 
+
+first the used the use(project) on the back edge of enclosure and extruded about 2mm and inside drawn two 
+centred point rectangles and chamfered the edge and extruded and coloured the box the main body part 1 traffic light yellow and the back cover is in royal blue. and I downloaded the official step file from the wave share to add in my assembly and I add  the switch in the assembly and completed the enclosure.
+![image on onshape](assets/12.jpg)
+![image on onshape](assets/13.jpg)
+![image on onshape](assets/14.jpg)
+![image on onshape](assets/15.jpg)
+![image on onshape](assets/16.jpg)
+![image on onshape](assets/17.jpg)
+![image on onshape](assets/19.jpg)
+![image on onshape](assets/18.jpg)
 
 
 
-**Total time spent: 2h**
+
+
+**Total time spent: h**
 
 
 
