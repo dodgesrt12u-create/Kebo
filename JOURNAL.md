@@ -21,4 +21,11 @@ total time: ""
 
 ![image on onshape](assets/2.jpg)
 
+# opening for the display 
+
+I started the sketch in front side of the box. I drawn two centre point circle outer diameter of the circle is 38.9 mm
+and the inner diameter is 35.5mm. the gap between outer circle and inner circle is the bezel for holding the display
+
+![image on onshape](assets/3.1.jpg)
+![image on onshape](assets/3.jpg)
 **Total time spent: 2h**
