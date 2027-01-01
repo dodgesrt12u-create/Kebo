@@ -27,5 +27,16 @@ I started the sketch in front side of the box. I drawn two centre point circle o
 and the inner diameter is 35.5mm. the gap between outer circle and inner circle is the bezel for holding the display
 
 ![image on onshape](assets/3.1.jpg)
-![image on onshape](assets/3.jpg)
+![image on onshape](assets/4.png)
+![image on onshape](assets/5.0.jpg)
+![image on onshape](assets/6.jpg)
+
+# Cut out for USB port and switch 
+
+
+
+
 **Total time spent: 2h**
+
+
+
