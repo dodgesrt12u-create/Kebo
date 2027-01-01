@@ -33,6 +33,8 @@ and the inner diameter is 35.5mm. the gap between outer circle and inner circle 
 
 # Cut out for USB port and switch 
 
+I making the cut out for the USB port and switch first open the sketch on the bottom and drawn the USB port and fillet at the four corners next on the right side wall I drawn the centred rectangle for the switch and extruded both
+
 
 
 
