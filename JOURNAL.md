@@ -41,7 +41,7 @@ I making the cut out for the USB port and switch first open the sketch on the bo
 ![image on onshape](assets/10.jpg)
 ![image on onshape](assets/11.jpg)
 
-#creating the back cover for the box and completing the enclosure 
+# creating the back cover for the box and completing the enclosure 
 
 first the used the use(project) on the back edge of enclosure and extruded about 2mm and inside drawn two 
 centred point rectangles and chamfered the edge and extruded and coloured the box the main body part 1 traffic light yellow and the back cover is in royal blue. and I downloaded the official step file from the wave share to add in my assembly and I add  the switch in the assembly and completed the enclosure.
