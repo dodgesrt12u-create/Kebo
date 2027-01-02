@@ -16,4 +16,10 @@ KEBO is a small desk robot that I built using the Waveshare ESP32-S3 LCD 1.28 bo
 - Waveshare ESP32-S3-LCD-1.28 (non-touch version), 16 MB flash, 2 MB PSRAM
 - GC9A01 display (SPI), QMI8658 IMU (I2C, SDA = GPIO6, SCL = GPIO7), BOOT button (GPIO0)(connected internally on board)
 - A 3.7 V Li-ion battery can go on the MX1.25 2-pin connector. the board charges it over USB)
+
+## Design
+
+Here I designed the enclosure for my project using onshape mobile app 
+
+![](assets/18.jpg)
   
