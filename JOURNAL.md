@@ -62,3 +62,8 @@ centred point rectangles and chamfered the edge and extruded and coloured the bo
 
 
 
+## Janaury 2 , 2027: <CREATING THE CODE!>
+
+TODAY I started the work on code for my project. first I set up to the platformio.ino and set up the header files in include (the library display). next I type the source code in boards I put the partition file and completed the code the code is much longer then I thought very very longer I have some doubts I asked my friends and clear that. because iam intermediate coder no I finished  the code work the main file is found in the src as main.cpp.
+
+**Total time spent: 5h**
