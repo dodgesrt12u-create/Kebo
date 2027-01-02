@@ -22,4 +22,19 @@ KEBO is a small desk robot that I built using the Waveshare ESP32-S3 LCD 1.28 bo
 Here I designed the enclosure for my project using onshape mobile app 
 
 ![](assets/18.jpg)
+
+
+
+## 3D CAD Design
+
+The kebo enclosure was designed using Onshape.
+
+[View 3D CAD Model](https://cad.onshape.com/documents/a40a51b9b71a76a43620b545/w/b8a0929d040801f687472450/e/8f40fdc4d587ee5fdf9b38cf)
+
+
+## SCHEMATIC 
+
+Since, there is no PCB for my project the schematic for my project is
+
+![](hardware/schematic.jpg)
   
