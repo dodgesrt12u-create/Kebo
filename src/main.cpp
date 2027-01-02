@@ -10,27 +10,7 @@
 #include <WiFi.h>
 #include <WebServer.h>
 
-// Home menu with four apps for the NON-TOUCH Waveshare ESP32-S3-LCD-1.28
-// (round 240x240 GC9A01 display, QMI8658 IMU, BOOT button on GPIO0).
-//
-//   MAZE   tilt the board to roll the ball through the rings of a round labyrinth to the middle (4 levels)
-//   STEPS  step counter (counts in the background, saved to flash)
-//   TIMER  flip-to-start kitchen timer (logic from examples/flip_timer.cpp)
-//   SCALE  slide the board along a thing and read its length in cm (distance from the IMU, approx)
-//
-// Controls:
-//   BOOT button  MENU: short press = next tile, hold 1 s = open the selected app
-//                APPS: hold 1 s = back to the menu; a short press does the app action shown on the screen
-//   Bluetooth    BLE UART (Nordic UART service), device name BLE_NAME. Connect with a BLE terminal app
-//                (nRF Connect, Serial Bluetooth Terminal in BLE mode, LightBlue) and send a text command:
-//                1 / maze, 2 / steps, 3 / timer, 4 / scale = open that app
-//                0 / menu = back to the menu     click = same as a BOOT short press     status, help
-//                The board replies on the same service (screen changes, the scale result, step count).
-//   Wi-Fi        The board makes its own network WIFI_SSID (password WIFI_PASS). Join it on the phone and
-//                open http://192.168.4.1 for buttons: BALL, STEPS, TIMER, SCALE, MENU, CLICK.
-// Everything is drawn into a full-screen sprite that is pushed to the panel once per frame.
-
-// ---------------- hardware ----------------
+// ---------------- hardware section ----------------
 #define SCR 240
 #define CX  120
 #define CY  120
@@ -44,23 +24,20 @@
 #define GYRO_LSB       64.0f     // +/-512 dps range
 #define ACC_Y_OFFSET_G 0.10f     // the accelerometer Y axis reads about +0.1 g too high
 
-// IMU axis -> screen axis for tilt (the face looks where the board is tilted). Screen X grows to the right, screen Y downwards.
-// The eyes look towards +X when TILT_X_SIGN * accel[TILT_X_AXIS] is positive (same for Y).
-// Flip a sign or swap the axis indices (0 = IMU X, 1 = IMU Y) if the eyes look the wrong way.
 #define TILT_X_AXIS 0
 #define TILT_X_SIGN (+1.0f)
 #define TILT_Y_AXIS 1
 #define TILT_Y_SIGN (-1.0f)
 
-// BOOT button
+// BOOT button 🔘 
 #define BTN_LONG_MS     1000
 #define BTN_DEBOUNCE_MS 30
 
-// Menu
+// this is Menu 
 #define TILE_HALF    40          // tiles are 80x80
 #define TILE_RADIUS  18
 
-// Steps
+// Steps calculator 
 #define STEP_GOAL        10000
 #define STEP_M           0.7f    // metres per step
 #define STEP_KCAL        0.04f   // kcal per step (rough)
@@ -76,7 +53,7 @@
 #define STEP_SAVE_EVERY  100
 #define STEP_CONFIRM_MS  4000    // the reset question goes away after this long without a click
 
-// Flip timer (as in flip_timer.cpp)
+// Flip timer  (as in flip_timer.cpp)
 #define FACE_THRESHOLD_G   0.5f  // gravity on the dominant axis must exceed this (g)
 #define FACE_DEBOUNCE_MS   100
 #define ROTATE_DEBOUNCE_MS 300   // the display follows the board orientation after this delay
@@ -90,7 +67,7 @@
 #define NUS_RX        "6E400002-B5A3-F393-E0A9-E50E24DCCA9E"   // the phone writes commands here
 #define NUS_TX        "6E400003-B5A3-F393-E0A9-E50E24DCCA9E"   // the board notifies replies here
 
-// Wi-Fi access point
+// Wi-Fi access point (change the ssid and password when you use)
 #define WIFI_SSID     "MenuBot"
 #define WIFI_PASS     "12345678"                               // at least 8 characters
 
@@ -128,7 +105,7 @@ Preferences prefs;
 enum Screen { MENU = 0, APP_BALL, APP_STEPS, APP_TIMER, APP_SCALE };
 static void switchTo(Screen s);
 
-// ======================= QMI8658 IMU =======================
+// ======================= qmi8658 IMU =======================
 static uint8_t imuAddr = 0;
 static float imuAcc[3] = {0, 0, 1};                  // latest accelerometer sample (g)
 
@@ -323,10 +300,6 @@ static void stepsSave(uint32_t now, bool force) {
 }
 
 // ======================= APP: MAZE (ball-in-a-maze puzzle) =======================
-// A round labyrinth like the wooden toy: tilt the board to roll the ball from the outer groove, through the gap in
-// each ring, to the middle. A short spoke in every groove blocks the short way round, so pick the right direction.
-// Colours follow the case and the face: black screen, orange walls (the orange of the eyes), white ball.
-// Angles are in degrees on the screen: 0 = right, 90 = down, 180 = left, 270 = up.
 #define MZ_R          5.0f       // ball radius
 #define MZ_RIM        116.0f     // inner edge of the outer wall
 #define MZ_HALF_T     3.0f       // half thickness of the rings and spokes
@@ -341,8 +314,6 @@ static void stepsSave(uint32_t now, bool force) {
 #define MZ_N_LEVELS   4
 static const float MZ_RING_R[MZ_N_RINGS] = {97, 75, 53, 31};   // radius of the centre line of each ring wall
 
-// Groove i is the channel just outside ring i (groove 0 is the outer one). The ball leaves groove i through the gap of
-// ring i, so a level is solved by: reach gap[0], then gap[1], ... then the middle.
 struct MzLevel {
     int16_t start;                                   // where the ball starts in the outer groove
     int16_t gap[MZ_N_RINGS];                         // gap angle of each ring
