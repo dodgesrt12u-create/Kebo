@@ -3,7 +3,7 @@ title: "Kebo"
 github: "https://github.com/dodgesrt12u-create/Kebo"
 description: "KEBO is a small desk robot that I built using the Waveshare ESP32-S3 LCD 1.28inch board. The robot has a cute animated face with blinking eyes. Its eyes also move depending on how I will tilt the device. I added four small apps to make it more useful: a tilt maze game for entertainment, a step counter, a kitchen timer that starts when the device is flipped, and a measuring scale that lets me measure objects in centimetres"
 created_at: "2027-01-01"
-total_time: "9h"
+total_time: "10h"
 ---
 
 ----
@@ -74,8 +74,8 @@ centred point rectangles and chamfered the edge and extruded and coloured the bo
 
 TODAY I started the work on code for my project. first I set up to the platformio.ino and set up the header files in include (the library display). next I type the source code in boards I put the partition file and completed the code the code is much longer then I thought very very longer I have some doubts I asked my friends and clear that. because iam intermediate coder no I finished  the code work the main file is found in the src as main.cpp.
 
-![editing code on vs code](assets/21.png)
-![editing code on vs code](assets/22.png)
-![editing code on vs code](assets/23.png)
+![editing code on vs code](https://fabricate.hackclub-assets.com/8b990e5377943dfc62b61526320ee8767ca3470bd5bd8eb0c7f35f59932b4d08/image-jpeg/21.png)
+![editing code on vs code](https://fabricate.hackclub-assets.com/a737459e4481368bce6a20555e7081bde32833bd41f0f28f16bba95cd146d7e3/image-jpeg/22.png)
+![editing code on vs code](https://fabricate.hackclub-assets.com/510dcc718b661b6e3752e980e1a5d3dab1f340ef05c6b993dba47432005d882d/image-jpeg/23.png)
 
 **Total time spent: 6h**
