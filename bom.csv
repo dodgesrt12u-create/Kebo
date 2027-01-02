@@ -1,9 +1,8 @@
-Item #,Designator,Component,Specification / Value,Qty,Unit Price (INR),Line Total (INR),Vendor,Product Link
-1,U1,Waveshare ESP32-S3-LCD-1.28,"Non-touch, 240x240 GC9A01 round IPS LCD, QMI8658 IMU, USB-C (SKU: R101209)",1,1979.00,1979.00,Robu.in,https://robu.in/product/waveshare-esp32-s3-development-board-32-bit-lx7-dual-core-processor-integrates-gc9a01-display-driver-chip-with-1-28inch-ips-round-lcd/
-2,BT1,3.7V 480mAh Li-Po Battery,"Single-cell 3.7V rechargeable pouch cell KP 502030, 30.8x20x5.5mm (SKU: BCL-QC1304)",1,108.00,108.00,Quartz Components,https://quartzcomponents.com/products/3-7v-480mah-li-po-rechargeable-battery-1
-3,SW1,Slide Switch SS-12D00 1P2T,"3-pin mini SPDT slide switch, DC 50V 0.5A (SKU: 1883688)",1,1.61,1.61,Robu.in,https://robu.in/product/1-month-warranty-255/
-4,J1,WAFER-MX1.25-2PJK-XUNPU,"1.25mm pitch 1x2P PicoBlade (MX1.25) female wire-to-board housing (SKU: R218897)",1,0.65,0.65,Robu.in,https://robu.in/product/wafer-mx1-25-2pjk-xunpu-25%E2%84%8385%E2%84%83-1-25mm-1x2p-picoblademx-1-25-2-1-without-a-buckle-p1-25mm-housings-wire-to-board-wire-to-wire-rohs/
-5,ENC1 / ENC2,3D-Printed Enclosure (Main Body + Rear Lid),"Custom 46x46x20mm shell + 0.25mm snap-fit lid, Yellow PETG, 0.1mm High Quality, 20% infill (15.15g)",1,96.00,96.00,Robu.in (3D Printing),https://robu.in/3d-printing-service/
-6,SHIP,Total Shipping,"Free on Robu.in (order > Rs 500) + Rs 50.00 on Quartz Components (order < Rs 500)",1,50.00,50.00,Quartz Components,https://quartzcomponents.com/
-,,Parts Subtotal,All components + 3D print (incl. GST),,2185.26,,,
-,,Grand Total,Complete Kebo build cost (INR),,,2235.26,,
+Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes,Item #,Designator,Specification / Value
+Waveshare ESP32-S3-LCD-1.28,Part,1,1979.00,1979.00,https://robu.in/product/waveshare-esp32-s3-development-board-32-bit-lx7-dual-core-processor-integrates-gc9a01-display-driver-chip-with-1-28inch-ips-round-lcd/,Robu.in,Grant,,1,U1,"Non-touch, 240x240 GC9A01 round IPS LCD, QMI8658 IMU, USB-C (SKU: R101209)"
+3.7V 480mAh Li-Po Battery,Part,1,108.00,108.00,https://quartzcomponents.com/products/3-7v-480mah-li-po-rechargeable-battery-1,Quartz Components,Grant,,2,BT1,"Single-cell 3.7V rechargeable pouch cell KP 502030, 30.8x20x5.5mm (SKU: BCL-QC1304)"
+Slide Switch SS-12D00 1P2T,Part,1,1.61,1.61,https://robu.in/product/1-month-warranty-255/,Robu.in,Grant,,3,SW1,"3-pin mini SPDT slide switch, DC 50V 0.5A (SKU: 1883688)"
+WAFER-MX1.25-2PJK-XUNPU,Part,1,0.65,0.65,https://robu.in/product/wafer-mx1-25-2pjk-xunpu-25%E2%84%8385%E2%84%83-1-25mm-1x2p-picoblademx-1-25-2-1-without-a-buckle-p1-25mm-housings-wire-to-board-wire-to-wire-rohs/,Robu.in,Grant,,4,J1,1.25mm pitch 1x2P PicoBlade (MX1.25) female wire-to-board housing (SKU: R218897)
+3D-Printed Enclosure (Main Body + Rear Lid),3D printed,1,96.00,96.00,https://robu.in/3d-printing-service/,Robu.in (3D Printing),Grant,,5,ENC1 / ENC2,"Custom 46x46x20mm shell + 0.25mm snap-fit lid, Yellow PETG, 0.1mm High Quality, 20% infill (15.15g)"
+Total Shipping,Shipping,1,50.00,50.00,https://quartzcomponents.com/,Quartz Components,Grant,,6,SHIP,Free on Robu.in (order > Rs 500) + Rs 50.00 on Quartz Components (order < Rs 500)
+Total,,,,2235.26,,,,,,,
