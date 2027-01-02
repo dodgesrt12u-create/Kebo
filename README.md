@@ -42,8 +42,6 @@ Since, there is no PCB for my project the schematic for my project is
 
 ## Bill of Materials (BOM)
 
-## Bill of Materials (BOM)
-
 | Item | Designator | Component | Qty | Unit Price (₹) | Total (₹) |
 |---:|---|---|---:|---:|---:|
 | 1 | U1 | Waveshare ESP32-S3-LCD-1.28 | 1 | 1979.00 | 1979.00 |
